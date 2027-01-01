@@ -1,0 +1,23 @@
+{
+  "format": 4,
+  "name": "organization",
+  "description": "Declares the compose org",
+  "org": {
+    "name": "compose",
+    "parent": {
+      "id": "git:cf5aa1eb94fb0985cc8ec0a174ca17814263b4cc",
+      "at": [
+        {
+          "url": "https://github.com/intisy/organization.git",
+          "number": "github:1484790995"
+        }
+      ]
+    },
+    "accounts": [
+      {
+        "provider": "github",
+        "account": "intisy-compose"
+      }
+    ]
+  }
+}
